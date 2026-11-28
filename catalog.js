@@ -18,7 +18,7 @@
 var STORE = {
   name: "The Alchemist Classroom",
   tagline: "The Teacher Toolbox",
-  supportEmail: "help@alchemistclassroom.com"
+  supportEmail: "alchemistclassroom@gmail.com"
 };
 
 var SECTIONS = [
