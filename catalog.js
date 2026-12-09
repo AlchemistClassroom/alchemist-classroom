@@ -231,6 +231,34 @@ var APPS = [
     buyUrl: "https://payhip.com/b/9S6Do"
   },
   {
+    id: "food-web-ripple",
+    section: "in-class-apps",
+    subjects: ["science"],
+    name: "Food Web Ripple",
+    price: "$5",
+    icon: "images/app-food-web-ripple.png",
+    short: "Students build food webs, follow the energy up the pyramid and predict how one change ripples through an ecosystem.",
+    description: "What happens to the whole pond when the cattails die? Food Web Ripple turns MS-LS2-2, MS-LS2-3 and MS-LS2-4 into a game students play on their own. Three ecosystems (a North Dakota prairie pothole, the Badlands grassland and a coral reef) each have four missions, with a hint after the first miss, then the answer and why. No timer, and read-aloud on every task.",
+    features: [
+      ["Build the web", "Click the food, then the eater. Arrows point the way energy flows, and a backwards arrow gets a \u201ctry it the other way.\u201d"],
+      ["Name the roles", "Producer, primary, secondary, tertiary or decomposer, including animals that fill two roles at once."],
+      ["Energy pyramid", "The 10% rule, where the rest of the energy goes, and why food chains stay short."],
+      ["Ripple effect", "Disease, pesticide runoff, overfishing and more. Students predict fewer, same or more, then run the seasons and watch every population rise or fall, with the reason."],
+      ["Show my teacher", "Students earn 1\u20133 stars per mission, and one tap shows every mission's stars in big text. Teacher options unlock everything or reset progress."],
+      ["Works offline", "One file. No logins, no internet, and no student data leaves the computer."]
+    ],
+    demoUrl: "demos/food-web-ripple/",
+    video: "videos/food-web-ripple.mp4",
+    screens: [
+      ["images/fwr-1.jpg", "Build the web: click the food, then the eater."],
+      ["images/fwr-2.jpg", "Name the roles, including animals that fill two at once."],
+      ["images/fwr-3.jpg", "Ripple effect: predict, then watch every population change."]
+    ],
+    includes: ["Food Web Ripple app file (one offline file)", "Quick Start guide", "Free updates to version 1"],
+    requirements: "Chromebook, Windows or Mac with Chrome or Edge. Works offline. Grades 6\u20138: MS-LS2-2, MS-LS2-3, MS-LS2-4.",
+    buyUrl: "https://payhip.com/b/W805k"
+  },
+  {
     id: "microscope-simulator",
     section: "in-class-apps",
     subjects: ["science"],
