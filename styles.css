@@ -228,3 +228,5 @@ p{margin:0 0 1em;max-width:var(--measure)}
 .subj-emblem svg{width:64px;height:64px}
 .folders{margin-top:.5rem}
 .demo-tag{align-self:flex-start;font-size:.8rem;font-weight:700;color:var(--teal);background:rgba(45,212,191,.12);border-radius:999px;padding:.2rem .65rem}
+/* demo video on an app page */
+.appvid{display:block;width:100%;height:auto;border-radius:12px;background:#0E1628;margin:.4rem 0 1rem}

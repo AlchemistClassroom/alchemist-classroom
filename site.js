@@ -119,11 +119,18 @@
       (a.demoUrl ? '<a class="btn btn-demo" href="' + esc(a.demoUrl) + '" target="_blank" rel="noopener">Try the free demo</a>' : "") +
       (b.live ? "" : '<p class="soon">The store opens soon. This button asks to be emailed when it does.</p>') +
       '<p class="soon">' + (a.price === "Free" ? "Enter your email at checkout and the download starts right away." : "Download link and instructions arrive by email right after you buy.") + '</p></aside>' +
-      '<div class="app-body"><h1>' + esc(a.name) + '</h1><p class="lead">' + esc(a.description || a.short) + "</p>" + windowHTML(a) + feats + install +
+      '<div class="app-body"><h1>' + esc(a.name) + '</h1><p class="lead">' + esc(a.description || a.short) + "</p>" + windowHTML(a) + videoHTML(a) + feats + install +
       "<h2>What you get</h2><ul class=\"ticks\">" + (a.includes || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
       "<h2>Works on</h2><p>" + esc(a.requirements) + "</p>" +
       '<h2>Your students\' data</h2><p>Everything you enter stays on your computer or your school\'s network drive. The app doesn\'t send data anywhere, and we never see it.</p>' +
       "</div></div></div>";
+  }
+
+  /* ---- demo video (optional "video" on an app) ---- */
+  function videoHTML(a) {
+    if (!a.video) return "";
+    var poster = (a.screens && a.screens[0]) ? ' poster="' + esc(a.screens[0][0]) + '"' : "";
+    return '<h2>See it in action</h2><video class="appvid" controls playsinline preload="none"' + poster + ' src="' + esc(a.video) + '" aria-label="' + esc(a.name) + ' demo video"></video>';
   }
 
   /* ---- app window: screenshot viewer ---- */
