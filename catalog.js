@@ -259,6 +259,34 @@ var APPS = [
     buyUrl: "https://payhip.com/b/W805k"
   },
   {
+    id: "history-dominoes",
+    section: "in-class-apps",
+    subjects: ["social-studies"],
+    name: "History Dominoes",
+    price: "$5",
+    icon: "images/app-history-dominoes.png",
+    short: "Students see history as a chain of causes and effects: put events in order, sort causes from effects and find the missing domino.",
+    description: "One event knocks over the next. History Dominoes helps middle schoolers see history as a chain of causes and effects, not a list of dates. Three units (The Dust Bowl, The Road to Revolution and The Fall of Rome) each start with a short read-aloud briefing, then four missions, with a hint before the answer. No timer, and read-aloud on every task.",
+    features: [
+      ["Timeline", "Put the events in order. Dates appear as each one is placed."],
+      ["Cause or effect?", "Sort each card as a cause that built up over time, the spark that set it off, or an effect."],
+      ["Missing domino", "Pick the event that fills the gap in a cause-and-effect chain, then watch the chain fall."],
+      ["What if?", "Test which causes really mattered, and show that big events have more than one cause."],
+      ["Show my teacher", "Students earn 1\u20133 stars per mission, and one tap shows every mission's stars. Teacher options unlock every unit or reset progress between students."],
+      ["Works offline", "One file. No logins, no internet, no student names, and progress stays on that computer."]
+    ],
+    demoUrl: "demos/history-dominoes/",
+    video: "videos/history-dominoes.mp4",
+    screens: [
+      ["images/hd-1.jpg", "Timeline: put the Road to Revolution events in order."],
+      ["images/hd-2.jpg", "Missing domino: find the event that fills the gap in the chain."],
+      ["images/hd-3.jpg", "Cause or effect?: sort what led to the fall of Rome and what came after."]
+    ],
+    includes: ["History Dominoes app file (one offline file)", "Quick Start guide", "Free updates to version 1"],
+    requirements: "Chromebook, Windows or Mac with Chrome or Edge. Works offline. Grades 6\u20138: C3 D2.His.14.6-8 and D2.His.1.6-8; Common Core RH.6-8.3 and RH.6-8.5.",
+    buyUrl: "https://payhip.com/b/zJk0w"
+  },
+  {
     id: "microscope-simulator",
     section: "in-class-apps",
     subjects: ["science"],
